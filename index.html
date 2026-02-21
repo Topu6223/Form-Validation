@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Matrimonial Biodata with Photo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌸 Matrimonial Biodata</h1>
+            <p>Please fill in your details honestly. All information is kept confidential.</p>
+        </header>
+
+        <form id="biodataForm" novalidate>
+            <!-- Full Name -->
+            <div class="form-group">
+                <label for="fullName">Full Name <span class="required">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Tanzid Ahmed">
+                <div class="error" id="error-fullName"></div>
+            </div>
+
+            <!-- Date of Birth -->
+            <div class="form-group">
+                <label for="dob">Date of Birth <span class="required">*</span></label>
+                <input type="date" id="dob" name="dob">
+                <div class="error" id="error-dob"></div>
+            </div>
+
+            <!-- Gender -->
+            <div class="form-group">
+                <label>Gender <span class="required">*</span></label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </div>
+                <div class="error" id="error-gender"></div>
+            </div>
+
+            <!-- Religion -->
+            <div class="form-group">
+                <label for="religion">Religion <span class="required">*</span></label>
+                <select id="religion" name="religion">
+                    <option value="">-- Select --</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="muslim">Muslim</option>
+                    <option value="christian">Christian</option>
+                    <option value="sikh">Sikh</option>
+                    <option value="jain">Jain</option>
+                    <option value="buddhist">Buddhist</option>
+                    <option value="other">Other</option>
+                </select>
+                <div class="error" id="error-religion"></div>
+            </div>
+
+            <!-- Education -->
+            <div class="form-group">
+                <label for="education">Education <span class="required">*</span></label>
+                <select id="education" name="education">
+                    <option value="">-- Select --</option>
+                    <option value="highschool">High School</option>
+                    <option value="bachelor">Bachelor’s Degree</option>
+                    <option value="master">Master’s Degree</option>
+                    <option value="phd">PhD / Doctorate</option>
+                    <option value="diploma">Diploma</option>
+                    <option value="other">Other</option>
+                </select>
+                <div class="error" id="error-education"></div>
+            </div>
+
+            <!-- Profession -->
+            <div class="form-group">
+                <label for="profession">Profession <span class="required">*</span></label>
+                <input type="text" id="profession" name="profession" placeholder="e.g. Software Engineer">
+                <div class="error" id="error-profession"></div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com">
+                <div class="error" id="error-email"></div>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+                <div class="error" id="error-phone"></div>
+            </div>
+
+            <!-- Address (optional) -->
+            <div class="form-group">
+                <label for="address">Address (optional)</label>
+                <textarea id="address" name="address" rows="3" placeholder="Your current address"></textarea>
+            </div>
+
+            <!-- ========== NEW: Photo Upload Section ========== -->
+            <div class="form-group">
+                <label for="photo">Upload Photo (optional)</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+                <div class="error" id="error-photo"></div>
+                <div class="photo-preview" id="photoPreviewContainer" style="display: none;">
+                    <img id="photoPreview" src="#" alt="Your photo preview">
+                </div>
+            </div>
+            <!-- ============================================== -->
+
+            <!-- Form actions -->
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">Submit Biodata</button>
+                <button type="reset" class="btn-reset">Reset</button>
+            </div>
+        </form>
+
+        <footer>
+            <p>© 2025 Simple Matrimonial | Built with care</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
